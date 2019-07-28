@@ -18,7 +18,8 @@ Welcome to the MSS54-XDFs wiki!
 3. K_ELU_KKOS_ERSATZ (Fan speed when signals implausible or missing)
 4. K_ELU_KKOS_Xof16 (Fan Speed based on AC Load)
 
-For example, when removing AC, zero the values in K_ELU_KKOS_ERSATZ and E_ELU_KKOS_Xof16)
+
+When removing AC, zero the values in K_ELU_KKOS_ERSATZ and E_ELU_KKOS_Xof16), so that fan does not run at the 60% default.
 
 
 
