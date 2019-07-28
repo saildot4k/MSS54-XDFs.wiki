@@ -1,14 +1,15 @@
 Welcome to the MSS54-XDFs wiki!
 [Idle Speed Adjustment](#idle-speed-adjustment)
+[Aux Fan Speeds](#aux-fan-speeds)
 
 
 
-* Idle Speed Adjustment
+# Idle Speed Adjustment
 1. NSOLL_AC (RPM) (Target Warm Idle)
 2. NSOLL_START (degC, RPM) (Start Idle Map)
 3. NSOLL_GRUND (degC, RPM) (Warm Idle Map)
 
-* Aux Fan Speeds:
+# Aux Fan Speeds:
 
 1. K_ELU_TKA (degC, Fan Speed)
 2. K_ELU_V (Vehicle Speed, Fan Speed Ratio * K_ELU_TKA) 
