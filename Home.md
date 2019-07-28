@@ -1,4 +1,5 @@
-Welcome to the MSS54-XDFs wiki!
+Welcome to the MSS54-XDFs wiki! 
+Here we hope to compile a list of most common items to adjust.
 
 [Idle Speed Adjustment](#idle-speed-adjustment)
 
