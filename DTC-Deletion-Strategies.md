@@ -1,4 +1,4 @@
-
+> DTC XDFs utilize Method 2, which are found in MSS54-XDFs/Engine Swap XDFs/
 
 **METHOD 1:**
 The first method to suppress a DTC, and coincidentally also the easiest, requires only a simple modification of the DTC string by replacing the 13th byte with '00':
@@ -39,6 +39,4 @@ Suffix |Function Group
 0x2F	|enabled/EGAS
 0x34	|enabled/EWS, immobilizer
 0xA5	|enabled/misfire
-
-> DTC XDFs utilize Method 2, which are found in MSS54-XDFs/Engine Swap XDFs/
 
