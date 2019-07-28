@@ -16,7 +16,7 @@ Here we hope to compile a list of most common items to adjust.
 
 1. K_ELU_TKA (degC, Fan Speed)
 2. K_ELU_V (Vehicle Speed, Fan Speed Ratio * K_ELU_TKA) 
-3. K_ELU_KKOS_ERSATZ (Fan speed when signals implausible or missing)
+3. K_ELU_KKOS_ERSATZ (Fan speed when there is no IHKA communication)
 4. K_ELU_KKOS_Xof16 (Fan Speed based on AC Load)
 
 
