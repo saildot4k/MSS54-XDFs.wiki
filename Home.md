@@ -3,4 +3,6 @@ Here we hope to compile a list of most common items to adjust.
 
 [Auxiliary Fan Speed](https://github.com/saildot4k/MSS54-XDFs/wiki/Aux-Fan-Speeds) 
 
+[Idle RPM](https://github.com/saildot4k/MSS54-XDFs/wiki/Idle-RPM)
+
 
