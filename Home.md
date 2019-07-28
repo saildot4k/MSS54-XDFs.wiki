@@ -13,7 +13,6 @@ Here we hope to compile a list of most common items to adjust.
 3. NSOLL_GRUND (degC, RPM) (Warm Idle Map)
 
 # Aux Fan Speeds:
-
 1. K_ELU_TKA (degC, Fan Speed)
 2. K_ELU_V (Vehicle Speed, Fan Speed Ratio * K_ELU_TKA) 
 3. K_ELU_KKOS_ERSATZ (Fan speed when there is no IHKA communication)
