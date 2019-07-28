@@ -1,5 +1,5 @@
 Welcome to the MSS54-XDFs wiki! 
-Here we hope to compile a list of most common items to adjust.
+Here we hope to compile a list of most common items to adjust, how to find them and use them.
 
 [Auxiliary Fan Speed](https://github.com/saildot4k/MSS54-XDFs/wiki/Aux-Fan-Speeds) 
 
