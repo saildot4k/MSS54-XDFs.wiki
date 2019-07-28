@@ -10,9 +10,11 @@ Welcome to the MSS54-XDFs wiki!
 * Aux Fan Speeds:
 
 1. K_ELU_TKA (degC, Fan Speed)
-2. K_ELU_V (Vehicle Speed, Fan Speed Ratio * K_ELU_TKA)
+2. K_ELU_V (Vehicle Speed, Fan Speed Ratio * K_ELU_TKA) 
 3. K_ELU_KKOS_ERSATZ (Fan speed when signals implausible or missing)
 4. K_ELU_KKOS_Xof16 (Fan Speed based on AC Load)
+
+For example, when removing AC, zero the values in K_ELU_KKOS_ERSATZ and E_ELU_KKOS_Xof16)
 
 
 
