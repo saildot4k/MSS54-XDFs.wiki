@@ -1,5 +1,7 @@
 Welcome to the MSS54-XDFs wiki!
+
 [Idle Speed Adjustment](#idle-speed-adjustment)
+
 [Aux Fan Speeds](#aux-fan-speeds)
 
 
