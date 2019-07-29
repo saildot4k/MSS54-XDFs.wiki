@@ -1,8 +1,8 @@
 Use `Gearing, Speedo Calibration, GangMinMax, Grenze.xlsx`
 
-K_S_GANG_1_NV_MIN/MAX_
+K_S_GANG_X_NV_MIN/MAX
 
-K_GANG_GRENZE_X_X_
+K_GANG_GRENZEX_X
 
 
 Transmission Ratios:
