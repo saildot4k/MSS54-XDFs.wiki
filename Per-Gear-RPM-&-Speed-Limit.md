@@ -1,3 +1,7 @@
+'K_N_MAX_VFEHLER': Engine_Speed_Dyno Limit
+
+'K_N_TBEGR': Engine_Speed_Max RPM Limit
+
 `KL_N_MAX`: Engine Speed_Maximum RPM
 
 [M3Forum Link](http://www.m3forum.net/m3forum/showthread.php?t=463374)
