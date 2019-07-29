@@ -1,3 +1,5 @@
+Correcting these values for Diff swaps/changes in gearing will retain SMG Function and SMG/6MT Cruise Control
+
 ### Gear Detection
 
 K_S_GANG_X_NV_MIN/MAX
