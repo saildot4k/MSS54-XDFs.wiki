@@ -23,4 +23,4 @@
 
 `K_SMG_I_HA:` Diff Ratio (Max is 4.25 due to MSS54/HP restrictions)
 
-`K_SMG_I_GANG_X`: Gear 1-6 and Reverse
+`K_SMG_I_GANG_X`: Gears 1-6 and Reverse
