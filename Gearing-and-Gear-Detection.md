@@ -1,7 +1,9 @@
 **NOTE:** Correcting these values for Diff swaps/changes in gearing will retain SMG Function and SMG/6MT Cruise Control
 
 ### Tire Diameter Factor
-`K_V_WEGIMPULSZAHL`: Pulses/KM IE E46 is 48 pulses/ tire rotation (from hub). E30 is 9 (from Diff)
+`K_V_WEGIMPULSZAHL`: Pulses/KM
+
+> E46 is 48 pulses/ tire rotation (from hub). E30 is 9 (from Diff)
 
 `=(1000/((((((Width*(Profile/100))*2)+(Diameter*25.4))*3.14159))/1000))*Pulses`
 
