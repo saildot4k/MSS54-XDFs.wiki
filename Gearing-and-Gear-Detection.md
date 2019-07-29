@@ -7,6 +7,7 @@
 
 `=(1000/((((((Width*(Profile/100))*2)+(Diameter*25.4))*π))/1000))*Pulses`
 
+***
 
 ### Gear Detection
 
