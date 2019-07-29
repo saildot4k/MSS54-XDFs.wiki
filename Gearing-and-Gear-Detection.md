@@ -1,4 +1,4 @@
-**NOTE: **Correcting these values for Diff swaps/changes in gearing will retain SMG Function and SMG/6MT Cruise Control
+**NOTE:** Correcting these values for Diff swaps/changes in gearing will retain SMG Function and SMG/6MT Cruise Control
 
 ### Gear Detection
 
