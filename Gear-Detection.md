@@ -1,11 +1,16 @@
-**Use `Gearing, Speedo Calibration, GangMinMax, Grenze.xlsx`**
+# Gear Detection
 
 K_S_GANG_X_NV_MIN/MAX
 
 K_GANG_GRENZEX_X
 
+> Use `Gearing, Speedo Calibration, GangMinMax, Grenze.xlsx`
 
-**Transmission Ratios:**
+***
+
+
+# Transmission Ratios:
+
 K_SMG_I_HA: Diff Ratio (Max is 4.25 due to coding restrictions)
 
 K_SMG_I_GANG_1: Gear 1
