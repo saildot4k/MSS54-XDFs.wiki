@@ -2,7 +2,7 @@
 
 ### Gear Detection
 
-K_S_GANG_X_NV_MIN/MAX
+`K_S_GANG_X_NV_MIN/MAX`
 
 K_GANG_GRENZEX_X
 
