@@ -1,3 +1,5 @@
+DegC @ RPM Segment
+
 `K_DWF_TOEL_0SEG`: 7000 RPM
 
 `K_DWF_TOEL_1SEG`: 6500 RPM
