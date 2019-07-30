@@ -13,3 +13,7 @@ Disable DTCs:
 `92  Lambda Sensor Post Cat Bank 1 Voltage Monitoring`
 
 `93  Lambda Sensor Post Cat Bank 2 Voltage Monitoring`
+
+`178  Catalytic Converter Efficiency Bank 1`
+
+`179  Catalytic Converter Efficiency Bank 2`
