@@ -1,6 +1,7 @@
-Post Cat O2 sensors are only used to determine CAT efficiency and health, removing the O2 sensors will only trigger DTCs and not the function of your ECU/ENGINE
+> Post Cat O2 sensors are only used to determine CAT efficiency and health, removing the O2 sensors will only trigger DTCs and not the function of your ECU/ENGINE
 
 Disable DTCs:
+
 `39  Lambda Sensor Heater Post Cat Bank 1`
 
 `40  Lambda Sensor Heater Post Cat Bank 2`
