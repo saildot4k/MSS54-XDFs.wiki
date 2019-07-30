@@ -25,3 +25,5 @@ Modification:
 > 30|1.100
 > 40|1.000
 > 70|1.000
+
+[M3Forum Link](http://www.m3forum.net/m3forum/showthread.php?t=479718)
