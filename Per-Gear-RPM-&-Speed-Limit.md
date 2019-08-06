@@ -2,7 +2,7 @@
 
 `K_N_TBEGR`: Value once exceeded will be recorded to deny warranty claims
 
-`KL_N_MAX`: Engine Speed_Maximum RPM
+`KL_N_MAX`: Engine Speed_Maximum RPM/Gear
 
 [M3Forum Link](http://www.m3forum.net/m3forum/showthread.php?t=463374)
 
