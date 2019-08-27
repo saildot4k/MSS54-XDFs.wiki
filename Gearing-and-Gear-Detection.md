@@ -3,7 +3,7 @@
 ### Tire Diameter Factor
 `K_V_WEGIMPULSZAHL`: Pulses/KM
 
-> E46 is 48 pulses/ tire rotation (from hub). E30 is 9 (from Diff)
+> E36/E46 is 48 pulses/ tire rotation (from ABS Ring). E30 is 9 (from Diff)
 
 `=(1000/((((((Width*(Profile/100))*2)+(Diameter*25.4))*π))/1000))*Pulses`
 
