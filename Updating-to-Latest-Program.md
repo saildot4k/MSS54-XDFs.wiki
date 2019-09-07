@@ -16,4 +16,4 @@ Currently only partial binaries are hosted on this repository.
 | 2601 | --- | --- |
 | 2801 | --- | --- |
 
-Use [BMW FLASH](http://bimmersoftware.com/bmwflash) or [MSS Flasher*](http://www.msstuning.com/mssflasher.html)(RECOMMENDED) to download and upload your .bins to your MSS54/HP.
+Use [BMW FLASH](http://bimmersoftware.com/bmwflash) or [MSS Flasher*](http://www.msstuning.com/mssflasher.html) to download and upload your .bins to your MSS54/HP.
