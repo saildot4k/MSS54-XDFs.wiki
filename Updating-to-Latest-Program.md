@@ -2,6 +2,8 @@ The MSS54 families (MSS54, MSS54HP, MSS54HP CSL) can run any software within the
 
 What this means is that should one want to upgrade (or downgrade for that matter), one can simply flash the full binary, NOT the partial, to your MSS54/HP/CSL.
 
+Currently only partial binaries are hosted on this repository.
+
 | MSS54 | MSS54HP | MSS54HP CSL |
 | --- | --- | --- |
 | 0701 | 1601 | 0301 |
@@ -12,4 +14,4 @@ What this means is that should one want to upgrade (or downgrade for that matter
 | 1701 | 2701 | --- |
 | 2101 | --- | --- |
 | 2601 | --- | --- |
-| 2801 |
+| 2801 | --- | --- |
