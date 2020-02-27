@@ -6,7 +6,7 @@ NOTE: Looking for full binaries.
 
 NOTE: Once the full binary is flashed, please flash the tune (or partial as it is known) of your choice back to match your needs.
 
-| MSS54 | MSS54HP | MSS54HP CSL |
+| [MSS54](https://github.com/saildot4k/MSS54-XDFs/tree/master/Unmodified%20BIN%20Dumps%20-%20Partials/MSS54%20Bins) | [MSS54HP](https://github.com/saildot4k/MSS54-XDFs/tree/master/Unmodified%20BIN%20Dumps%20-%20Partials/MSS54HP%20Bins) | [MSS54HP CSL](https://github.com/saildot4k/MSS54-XDFs/tree/master/Unmodified%20BIN%20Dumps%20-%20Partials/MSS54HP%20CSL%20Bins) |
 | --- | --- | --- |
 | 0701 | 1601 | 0301 |
 | 0901 | 1801 | 0401 |
