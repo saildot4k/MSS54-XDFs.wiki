@@ -1,8 +1,7 @@
 > Engine Swap DTC XDFs utilize Method 2, which are found in MSS54-XDFs/Engine Swap XDFs/
 > Reference DTC Spreadsheet [here](https://github.com/saildot4k/MSS54-XDFs/raw/master/DTC%20Codes%20w%20ODBII%20and%20Error%20Values.xlsx) for Decimal and Hex Error Numbers and naming
 
-Example DTC String: 
-Code:`AA 01 01 01 01 01 01 00 01 02 03 28 01 FF`
+Example DTC String: `AA 01 01 01 01 01 01 00 01 02 03 28 01 FF`
 
 The first byte `AA` is a hexadecimal value, which can be converted to decimal `170`. Some diagnostic software reports one or both of these values, which again you can use the above preadsheet [here](https://github.com/saildot4k/MSS54-XDFs/raw/master/DTC%20Codes%20w%20ODBII%20and%20Error%20Values.xlsx) to reference which error you are looking to suppress or fix.
 
