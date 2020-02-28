@@ -4,7 +4,7 @@
 Example DTC String: 
 Code:`AA 01 01 01 01 01 01 00 01 02 03 28 01 FF`
 
-The first byte Code:`AA` 
+The first byte `AA` is a hexadecimal value, which can be converted to decimal `170`. Some diagnostic software reports one or both of these values, which again you can use the above preadsheet [here](https://github.com/saildot4k/MSS54-XDFs/raw/master/DTC%20Codes%20w%20ODBII%20and%20Error%20Values.xlsx) to reference which error you are looking to suppress or fix.
 
 **METHOD 1:**
 The first method to suppress a DTC, and coincidentally also the easiest, requires only a simple modification of the DTC string by replacing the 13th byte with '00':
