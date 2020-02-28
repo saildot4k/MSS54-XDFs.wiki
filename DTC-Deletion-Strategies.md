@@ -1,4 +1,5 @@
-> DTC XDFs utilize Method 2, which are found in MSS54-XDFs/Engine Swap XDFs/
+> Engine Swap DTC XDFs utilize Method 2, which are found in MSS54-XDFs/Engine Swap XDFs/
+> Reference DTCs here for Decimal and Hex Error Numbers and naming: https://github.com/saildot4k/MSS54-XDFs/raw/master/DTC%20Codes%20w%20ODBII%20and%20Error%20Values.xlsx
 
 **METHOD 1:**
 The first method to suppress a DTC, and coincidentally also the easiest, requires only a simple modification of the DTC string by replacing the 13th byte with '00':
