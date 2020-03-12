@@ -45,3 +45,4 @@ Suffix |Function Group
 0x34	|enabled/EWS, immobilizer
 0xA5	|enabled/misfire
 
+> MSS54HP CSL NOTE: many DTCs are disabled by default from BMW.
