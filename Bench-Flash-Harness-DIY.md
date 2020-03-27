@@ -1,4 +1,5 @@
 Please Reference Image for Wiring
+You will want a BMW INPA/Ediabas K+DCAN USB to OBDII cable
 
 ODB Plug Part Number: 61138380698
 
