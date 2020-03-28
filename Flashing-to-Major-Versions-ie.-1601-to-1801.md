@@ -5,7 +5,10 @@ What this means is that should one want to upgrade (or downgrade for that matter
 NOTE: Looking for full binaries.
 
 NOTE: Once the full binary is flashed, please flash the tune (or partial as it is known) of your choice back to match your needs.
+Full Binaries:
+[Click Here](https://github.com/saildot4k/MSS54-XDFs/tree/master/Unmodified%20BIN%20Dumps%20-%20Full)
 
+Partials:
 | [MSS54](https://github.com/saildot4k/MSS54-XDFs/tree/master/Unmodified%20BIN%20Dumps%20-%20Partials/MSS54%20Bins) | [MSS54HP](https://github.com/saildot4k/MSS54-XDFs/tree/master/Unmodified%20BIN%20Dumps%20-%20Partials/MSS54HP%20Bins) | [MSS54HP CSL](https://github.com/saildot4k/MSS54-XDFs/tree/master/Unmodified%20BIN%20Dumps%20-%20Partials/MSS54HP%20CSL%20Bins) |
 | --- | --- | --- |
 | 0701 | 1601 | 0301 |
