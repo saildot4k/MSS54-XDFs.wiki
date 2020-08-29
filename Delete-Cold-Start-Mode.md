@@ -1,6 +1,6 @@
 `K_TI_TMOT_KS`: Default 60, Set to 00
 
-`K_TI_TMOT_VSP`:
+`KL_TI_TMOT_VSP`:
 
  Default:
 > [tmot *C] | [ti factor]
