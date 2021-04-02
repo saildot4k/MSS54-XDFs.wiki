@@ -13,6 +13,7 @@
 ![](https://raw.githubusercontent.com/saildot4k/MSS54-XDFs/master/Engine%20Swap%20XDFs/PWM%20FAN%20WIRING/Fan%20Values%20w%20AC%20Z3M.png)
 
 ***
+**Courtesy of Terraphantm**
 The DME takes the radiator outlet temperature and pushes into the function KL_ELU_TKA (seen below). If the radiator outlet temperature is bad, the DME takes the value from the block sensor, subtracts 10, and pushes that into the function. The output from the function is the duty cycle determined from the coolant temp; the output is held in a register until later.
 
 Next, the DME tries to figure out what the AC's requested duty cycle is. If the compressor is off or the intake air temperature is less than 10ºC, it assumes 0. If there's an error on the IHKA side, the DME assumes 60%. Otherwise the IHKA well send a message over the can-bus (through the instrument cluster) requesting 1 of 16 speeds. The DME takes that number, and uses one of the K_ELU_KKOS[*of16] values. The resulting value is stored in a register.
