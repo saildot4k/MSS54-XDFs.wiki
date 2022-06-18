@@ -1,12 +1,12 @@
-`K_ELU_TKA`: (degC, Fan Speed)
+`KL_ELU_TKA`: (degC, Fan Speed)
 
-`K_ELU_V`: (Vehicle Speed, Fan Speed Ratio * K_ELU_TKA) 
+`KL_ELU_V`: (Vehicle Speed, Fan Speed Ratio * KL_ELU_TKA) 
 
 `K_ELU_KKOS_ERSATZ`: (Fan speed when there is no IHKA communication)
 
 `K_ELU_KKOS_Xof16`: (Fan Speed based on AC Load)
 
-> Change K_ELU_TKA values to requested fan speed. From there that value is multiplied by the K_ELU_V value, which will be your Aux fan speed.
+> Change KL_ELU_TKA values to requested fan speed. From there that value is multiplied by the KL_ELU_V value, which will be your Aux fan speed.
 
 > When removing AC, zero the values in K_ELU_KKOS_ERSATZ and E_ELU_KKOS_Xof16), so that fan does not run at the 60% default.
 
